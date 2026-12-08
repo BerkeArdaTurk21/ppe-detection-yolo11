@@ -1,0 +1,110 @@
+{
+  "ultralytics_version": "8.4.230",
+  "torch_version": "2.11.0+cu128",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "dataset": {
+    "name": "Ultralytics Construction-PPE",
+    "licence": "CC BY 4.0",
+    "test_source": "100 images held out from the original train split (seed 42)",
+    "classes": [
+      "helmet",
+      "gloves",
+      "vest",
+      "boots",
+      "goggles",
+      "Person",
+      "no_helmet",
+      "no_goggle",
+      "no_gloves",
+      "no_boots",
+      "forklift",
+      "no_vest"
+    ],
+    "images": {
+      "train": 700,
+      "val": 200,
+      "test": 100
+    },
+    "boxes": {
+      "train": 10415,
+      "val": 2961,
+      "test": 1487
+    }
+  },
+  "training": {
+    "model": "yolo11n.pt",
+    "epochs": 30,
+    "imgsz": 640,
+    "batch": 16,
+    "seed": 42,
+    "train_time_min": 5.34,
+    "best_val_epoch": 30,
+    "best_pt_mb": 5.49
+  },
+  "test": {
+    "precision": 0.8765715514093063,
+    "recall": 0.7172637163146763,
+    "f1": 0.788956024398834,
+    "mAP50": 0.7697961625706168,
+    "mAP50_95": 0.5578307226879106,
+    "speed_ms": {
+      "preprocess": 0.77,
+      "inference": 5.42,
+      "loss": 0.0,
+      "postprocess": 2.53
+    }
+  },
+  "validation": {
+    "precision": 0.8436830300155024,
+    "recall": 0.6936442381470026,
+    "f1": 0.7613419527924823,
+    "mAP50": 0.7477220860211012,
+    "mAP50_95": 0.5306055539339832,
+    "speed_ms": {
+      "preprocess": 0.69,
+      "inference": 3.58,
+      "loss": 0.0,
+      "postprocess": 1.38
+    }
+  },
+  "comparison": {
+    "Person class | pretrained YOLO11n": {
+      "precision": 0.9769,
+      "recall": 0.8719,
+      "f1": 0.9214,
+      "mAP50": 0.9423,
+      "mAP50_95": 0.7508
+    },
+    "Person class | fine-tuned best.pt": {
+      "precision": 0.9388,
+      "recall": 0.9504,
+      "f1": 0.9446,
+      "mAP50": 0.9572,
+      "mAP50_95": 0.8231
+    },
+    "All PPE classes (mean) | pretrained YOLO11n": {
+      "precision": 0.0814,
+      "recall": 0.0727,
+      "f1": 0.0768,
+      "mAP50": 0.0785,
+      "mAP50_95": 0.0626
+    },
+    "All PPE classes (mean) | fine-tuned best.pt": {
+      "precision": 0.8678,
+      "recall": 0.7277,
+      "f1": 0.7837,
+      "mAP50": 0.7734,
+      "mAP50_95": 0.5713
+    }
+  },
+  "inference_ms": {
+    "fine-tuned best.pt | CPU mean ms": 55.9,
+    "fine-tuned best.pt | CPU median ms": 56.2,
+    "fine-tuned best.pt | GPU mean ms": 29.1,
+    "fine-tuned best.pt | GPU median ms": 26.8,
+    "pretrained YOLO11n | CPU mean ms": 51.5,
+    "pretrained YOLO11n | CPU median ms": 51.6,
+    "pretrained YOLO11n | GPU mean ms": 24.3,
+    "pretrained YOLO11n | GPU median ms": 23.6
+  }
+}

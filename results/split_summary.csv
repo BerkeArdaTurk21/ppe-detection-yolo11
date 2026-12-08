@@ -1,0 +1,5 @@
+split,images,boxes,empty_images,mean_boxes_per_image
+train,700,10415,0,14.878571428571428
+val,200,2961,0,14.805
+test,100,1487,0,14.87
+total,1000,14863,0,14.863

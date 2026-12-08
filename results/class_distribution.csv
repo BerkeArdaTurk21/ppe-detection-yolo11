@@ -1,0 +1,13 @@
+class_name,train,val,test,total
+helmet,1115,294,167,1576
+gloves,1369,381,179,1929
+vest,1283,340,193,1816
+boots,1762,481,241,2484
+goggles,537,139,75,751
+Person,1720,481,242,2443
+no_helmet,557,179,77,813
+no_goggle,230,82,35,347
+no_gloves,725,203,114,1042
+no_boots,484,178,85,747
+forklift,239,73,36,348
+no_vest,394,130,43,567

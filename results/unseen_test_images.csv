@@ -1,0 +1,13 @@
+image,true_boxes,detections,mean_confidence,detected_classes
+ultralytics-ppe-nov2026-083.jpg,8,8,0.8679436445236206,"helmet×1, gloves×2, vest×1, boots×2, Person×1, no_goggle×1"
+ultralytics-ppe-nov2026-209.jpg,9,9,0.8820558190345764,"helmet×1, gloves×2, vest×1, boots×2, goggles×1, Person×1, forklift×1"
+ultralytics-ppe-nov2026-327.jpg,8,9,0.7247726917266846,"helmet×1, boots×2, Person×1, no_goggle×1, no_gloves×3, no_vest×1"
+ultralytics-ppe-nov2026-054.jpg,8,8,0.8859198093414307,"vest×1, goggles×1, Person×1, no_helmet×1, no_gloves×2, no_boots×2"
+source-58c7f3d161f4a1348b91f9808ba107a3.jpg,36,27,0.7049565315246582,"helmet×5, gloves×3, vest×6, boots×6, Person×6, no_helmet×1"
+ultralytics-ppe-nov2026-116.jpg,16,16,0.8661905527114868,"helmet×1, gloves×4, vest×2, boots×4, goggles×2, Person×2, no_helmet×1"
+ultralytics-ppe-nov2026-154.jpg,9,10,0.8057384490966797,"helmet×1, vest×1, goggles×1, Person×1, no_helmet×1, no_gloves×2, no_boots×2, forklift×1"
+source-0e2a4d4463396c949ccdf3a3253e1552.jpg,29,26,0.6963150501251221,"helmet×5, gloves×2, vest×5, boots×5, Person×5, no_gloves×4"
+source-5140dd69d9fd4bda1414dfea2e2e0512.jpg,22,7,0.5443920493125916,"vest×2, Person×5"
+ultralytics-ppe-nov2026-317.jpg,8,8,0.895417332649231,"helmet×1, gloves×1, vest×1, boots×2, goggles×1, Person×1, no_gloves×1"
+source-078aa002dcdc9f8ffd092bed4da44e59.jpg,18,17,0.6840759515762329,"helmet×2, vest×5, boots×5, Person×3, no_helmet×1, no_gloves×1"
+source-b6c58df2d8dae678b01bd4c57f28e6b3.jpg,15,6,0.6984416842460632,"helmet×1, Person×5"
