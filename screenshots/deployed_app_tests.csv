@@ -1,0 +1,6 @@
+image,detections,inference_ms_cloud_cpu,ppe_violations
+ultralytics-ppe-nov2026-083.jpg,8,39,1 × no_goggle
+ultralytics-ppe-nov2026-327.jpg,9,38,"3 × no_gloves, 1 × no_goggle, 1 × no_vest"
+ultralytics-ppe-nov2026-154.jpg,10,36,"2 × no_boots, 2 × no_gloves, 1 × no_helmet"
+source-0e2a4d4463396c949ccdf3a3253e1552.jpg,26,38,4 × no_gloves
+source-078aa002dcdc9f8ffd092bed4da44e59.jpg,17,52,"1 × no_gloves, 1 × no_helmet"
