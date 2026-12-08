@@ -1,7 +1,8 @@
+# Same versions as the training/evaluation run, so the app reproduces the notebook results
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch
-torchvision
-ultralytics
+torch==2.11.0
+torchvision==0.26.0
+ultralytics==8.4.230
 opencv-python-headless
 streamlit
 pillow
