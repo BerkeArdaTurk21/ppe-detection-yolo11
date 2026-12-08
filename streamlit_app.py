@@ -6,6 +6,8 @@ from pathlib import Path
 
 import pandas as pd
 import streamlit as st
+import torch
+import ultralytics
 from PIL import Image
 from ultralytics import YOLO
 
@@ -161,5 +163,7 @@ with tab_about:
     st.write("Ultralytics (AGPL-3.0), PyTorch, Streamlit, Pillow, pandas. "
              "Source code: [github.com/BerkeArdaTurk21/ppe-detection-yolo11]"
              "(https://github.com/BerkeArdaTurk21/ppe-detection-yolo11).")
+    st.caption(f"Running with PyTorch {torch.__version__}, Ultralytics {ultralytics.__version__}, "
+               f"Streamlit {st.__version__}.")
     st.caption("Academic project for the Deep Learning lab at Vizja University. Detections can be wrong; "
                "this is not a certified safety system.")
