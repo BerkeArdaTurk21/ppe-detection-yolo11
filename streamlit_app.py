@@ -46,8 +46,9 @@ with st.sidebar:
     st.header("Settings")
     conf = st.slider("Confidence threshold", 0.05, 0.95, 0.25, 0.05,
                      help="Boxes with a lower confidence score are hidden.")
-    iou = st.slider("NMS IoU threshold", 0.1, 0.9, 0.7, 0.05,
-                    help="Overlapping boxes of the same class above this IoU are merged.")
+    iou = st.slider("NMS IoU threshold", 0.1, 0.9, 0.5, 0.05,
+                    help="Overlapping boxes of the same class above this IoU are merged. "
+                         "0.5 is the Ultralytics default for prediction (used in the notebook).")
     st.caption(f"Model file: `models/{MODEL_PATH.name}`")
 
 tab_detect, tab_results, tab_about = st.tabs(["Detect", "Model results", "About"])
